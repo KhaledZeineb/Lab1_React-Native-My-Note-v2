@@ -1,13 +1,12 @@
-import React, { useState } from "react";
+import { useState } from "react";
 import {
-  View,
-  Text,
-  StyleSheet,
   FlatList,
+  StyleSheet,
+  Text,
   TouchableOpacity,
+  View,
 } from "react-native";
-import NoteItem from "../components/NoteItem";
-import NoteInput from "../components/NoteInput";
+import NoteItem from "../../components/NoteItem";
 
 // Sample initial notes data
 const initialNotes = [
